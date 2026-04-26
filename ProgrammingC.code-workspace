@@ -1,0 +1,23 @@
+{
+	"folders": [
+		{
+			"path": "../ProgrammingC"
+		},
+		{
+			"path": "../C++"
+		},
+		{
+			"path": "."
+		},
+		{
+			"path": "../HTML"
+		}
+	],
+	"settings": {
+		"files.associations": {
+			"ostream": "cpp",
+			"iostream": "cpp"
+		},
+		"liveServer.settings.multiRootWorkspaceName": "HTML"
+	}
+}
